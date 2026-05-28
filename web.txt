@@ -3,3 +3,4 @@ Hello Git
 DefaultConnection
 new connectiong
 added application
+git log
