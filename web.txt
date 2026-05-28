@@ -8,3 +8,4 @@ git rebasemaster change
 git logdev change
 dev change 1
 dev change 2
+dev change 3
