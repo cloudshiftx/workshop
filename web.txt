@@ -5,3 +5,4 @@ new connectiong
 added application
 git log
 git rebasemaster change
+git logdev change
